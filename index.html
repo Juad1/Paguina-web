@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperacion Diego</title>
+</head>
+<body>
+    <header class="header">
+<h1>Proyecto Pedagogico De Aula</h1>
+<p></p>
+<nav class="nav">
+    <div class="botones">
+       <a href="#Introduccion">Introduccion</a>
+    </div>
+    <div class="botones">
+       <a href="#Objetivos">Objetivos</a>
+    </div>
+    <div class="botones">
+       <a href="#MarcoReferencial">MarcoReferencial</a>
+    </div>
+    <div class="botones">
+       <a href="#Conclusion">Conclusion</a>
+    </div>
+    <div class="botones">
+       <a href="#Anexos">Anexos</a>
+    </div>
+</nav>
+    </header>  
+
+    <div id="Introduccion">
+        <H1>Introduccion</H1>
+        <p>Este proyecto busca fomentar el desarrollo de diversas habilidades artísticas, con un enfoque en las ciencias
+naturales y en las artes; en niños de tercer grado de primaria. Esta combinación se plantea como una estrategia
+innovadora, ya que permite la unión de dos áreas que comúnmente se trabajan de manera independiente, generando
+así un aprendizaje más significativo por medio de actividades que estimulen su creatividad, concentración,
+seguimiento de instrucciones, motricidad fina y gruesa; a la vez, generando nuevos aprendizajes enfocados en las
+ciencias naturales; buscando así, que los alumnos exploren y ejerciten sus capacidades artísticas a través de métodos
+lúdicos. El arte permite la exploración sensorial y la expresión creativa, mientras que la ciencia proporciona un
+inicio para la observación, la experimentación, la comprensión del entorno, tanto físico como biológico. Gracias a
+esto, el aprendizaje no es solo teórico, sino que también incorpora actividades didácticas, prácticas y artísticas que
+permiten la generación de nuevos conocimientos.</p>
+    </div>
+
+    <div id="Objetivos">
+        <H1>Objetivos</H1>
+        <p>
+Continuar con el proceso de aprendizaje creativo entorno de las ciencias naturales. </p>
+<h2>Objetivos específicos</h2>
+1.Implementación de los estados de la materia a través de actividades sensoriales <br>
+2.Promover habilidades motoras a través de actividades lúdico-didácticas sobre el sonido y la luz. <br>
+3.Integración de laboratorios prácticos por los cuales los niños interactúen con todas las áreas de las ciencias
+naturales.</p>
+    </div>
+
+    <div id="MarcoReferencial">
+        <H1>MarcoReferencial</H1>
+        <p>El marco referencial es un punto clave en el desarrollo escrito y practico del proyecto, aqui se investiga acerca de los temas a tocar en el proyecto, en este caso de ciencias naturales y artes; Los antecedentes teoricos son parte esencial del marco referencial y se basa en otras tesis sobre el mismo tema en comun (en este caso artes y ciencias naturales) para tener una orientacion
+           sobre el tema; El marco teorico, como su nombre lo indica, habla sobre la teoria en la que se trabajara, origen, significados, clasificaciones, principios etc. <br>
+           El marco referencial fue un pilar en el proyecto, aportando informacion y guia de que podemos trabajar y como.
+        </p>
+    </div>
+
+    <div id="Conclusion">
+        <H1>Conclusion</H1>
+        <p>Para concluir el proyecto pedagógico de aula, sintetizamos los resultados de nuestra investigación, tanto del primero como del segundo año, donde pudimos evidenciar el impacto que tuvo el proyecto en los estudiantes del Instituto
+Técnico Luis Oriuela. Este fue un proyecto pensado en y para los estudiantes, y se logró mostrar y plasmar en el tiempo y dedicación en este mismo; Aunque los estudiantes desde el primer sondeo no tuvieron grandes dificultades (de forma global), se alineó los objetivos del proyecto para trabajar en esas pequeñas dificultades y grandes fortalezas.
+Este proyecto transversal nos permitió ver la educación y la enseñanza desde una perspectiva distinta y más pedagógica, donde no solo trabajamos con las habilidades de los niños si no con las del grupo de trabajo, aquí la paciencia, la empatía, la comprensión y la tolerancia la trabajamos de forma continua lo que también fue un proyecto de alto impacto para el grupo de trabajo
+</p>
+</div>
+    
+<h1 id="Anexos">Anexos</h1>
+<div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext">1 / 6</div>
+  <img src="img/6.jpeg" style="width:100%">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 6</div>
+  <img src="img/2.jpeg" style="width:100%">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">3 / 6</div>
+  <img src="img/3.jpeg" style="width:100%">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">4 / 6</div>
+  <img src="img/4.jpeg" style="width:100%">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">5 / 6</div>
+  <img src="img/5.jpeg" style="width:100%">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">6 / 6</div>
+  <img src="img/1.jpeg" style="width:100%">
+</div>
+
+<a class="prev" onclick="plusSlides(-1)">❮</a>
+<a class="next" onclick="plusSlides(1)">❯</a>
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+
+<footer class="footer">
+<h3>Direccion Del Colegio Del Rosario</h3>
+<p>Cra. 9 #7 - 43, Zipaquira, Cundinamarca</p>
+<h3>Direccion Del Instituto Tecnico Luis Orjuela</h3>
+<p>Carrera 7 No 2055. Barrio el Cedro Kilómetro 1, Vía Cogua.</p>
+<h2>Siguenos</h2>
+
+</footer>
+
+</body>
+</html>
